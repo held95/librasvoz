@@ -1,0 +1,109 @@
+{
+  "gloss": "AMIGO",
+  "display_name": "Amigo",
+  "duration_ms": 1045,
+  "keyframes": [
+    {
+      "time_ms": 0,
+      "bones": {
+        "mixamorigRightShoulder": [
+          0.0,
+          0.0,
+          0.1
+        ],
+        "mixamorigRightArm": [
+          0.0,
+          0.0,
+          0.2397127693021015
+        ],
+        "mixamorigRightForeArm": [
+          0.11985638465105075,
+          0.0,
+          0.0
+        ],
+        "mixamorigRightHand": [
+          0.2,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "time_ms": 348,
+      "bones": {
+        "mixamorigRightShoulder": [
+          0.0,
+          0.0,
+          0.3598076211353316
+        ],
+        "mixamorigRightArm": [
+          0.0,
+          0.0,
+          0.2601480116065954
+        ],
+        "mixamorigRightForeArm": [
+          0.1300740058032977,
+          0.0,
+          0.0
+        ],
+        "mixamorigRightHand": [
+          0.020905692653530736,
+          0.2853169548885461,
+          0.0
+        ]
+      }
+    },
+    {
+      "time_ms": 696,
+      "bones": {
+        "mixamorigRightShoulder": [
+          0.0,
+          0.0,
+          -0.1598076211353315
+        ],
+        "mixamorigRightArm": [
+          0.0,
+          0.0,
+          -0.49986078090869684
+        ],
+        "mixamorigRightForeArm": [
+          -0.24993039045434842,
+          0.0,
+          0.0
+        ],
+        "mixamorigRightHand": [
+          -0.19562952014676113,
+          -0.1763355756877419,
+          0.0
+        ]
+      }
+    },
+    {
+      "time_ms": 1045,
+      "bones": {
+        "mixamorigRightShoulder": [
+          0.0,
+          0.0,
+          0.09999999999999994
+        ],
+        "mixamorigRightArm": [
+          0.0,
+          0.0,
+          0.2397127693021014
+        ],
+        "mixamorigRightForeArm": [
+          0.1198563846510507,
+          0.0,
+          0.0
+        ],
+        "mixamorigRightHand": [
+          -0.061803398874989514,
+          -0.176335575687742,
+          0.0
+        ]
+      }
+    }
+  ],
+  "hand_shape": "open_hand",
+  "movement": "wave"
+}

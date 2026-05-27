@@ -1,0 +1,205 @@
+{
+  "signs": [
+    {
+      "gloss": "OLA",
+      "file": "OLA.json"
+    },
+    {
+      "gloss": "OI",
+      "file": "OI.json"
+    },
+    {
+      "gloss": "TCHAU",
+      "file": "TCHAU.json"
+    },
+    {
+      "gloss": "OBRIGADO",
+      "file": "OBRIGADO.json"
+    },
+    {
+      "gloss": "POR-FAVOR",
+      "file": "POR-FAVOR.json"
+    },
+    {
+      "gloss": "SIM",
+      "file": "SIM.json"
+    },
+    {
+      "gloss": "NAO",
+      "file": "NAO.json"
+    },
+    {
+      "gloss": "BOM-DIA",
+      "file": "BOM-DIA.json"
+    },
+    {
+      "gloss": "BOA-TARDE",
+      "file": "BOA-TARDE.json"
+    },
+    {
+      "gloss": "BOA-NOITE",
+      "file": "BOA-NOITE.json"
+    },
+    {
+      "gloss": "COMO",
+      "file": "COMO.json"
+    },
+    {
+      "gloss": "VOCE",
+      "file": "VOCE.json"
+    },
+    {
+      "gloss": "EU",
+      "file": "EU.json"
+    },
+    {
+      "gloss": "NOS",
+      "file": "NOS.json"
+    },
+    {
+      "gloss": "ELES",
+      "file": "ELES.json"
+    },
+    {
+      "gloss": "TUDO-BEM",
+      "file": "TUDO-BEM.json"
+    },
+    {
+      "gloss": "TUDO-BOM",
+      "file": "TUDO-BOM.json"
+    },
+    {
+      "gloss": "QUERER",
+      "file": "QUERER.json"
+    },
+    {
+      "gloss": "PRECISAR",
+      "file": "PRECISAR.json"
+    },
+    {
+      "gloss": "PODER",
+      "file": "PODER.json"
+    },
+    {
+      "gloss": "CASA",
+      "file": "CASA.json"
+    },
+    {
+      "gloss": "ESCOLA",
+      "file": "ESCOLA.json"
+    },
+    {
+      "gloss": "TRABALHO",
+      "file": "TRABALHO.json"
+    },
+    {
+      "gloss": "FAMILIA",
+      "file": "FAMILIA.json"
+    },
+    {
+      "gloss": "AMIGO",
+      "file": "AMIGO.json"
+    },
+    {
+      "gloss": "COMER",
+      "file": "COMER.json"
+    },
+    {
+      "gloss": "BEBER",
+      "file": "BEBER.json"
+    },
+    {
+      "gloss": "DORMIR",
+      "file": "DORMIR.json"
+    },
+    {
+      "gloss": "ESTUDAR",
+      "file": "ESTUDAR.json"
+    },
+    {
+      "gloss": "FALAR",
+      "file": "FALAR.json"
+    },
+    {
+      "gloss": "VER",
+      "file": "VER.json"
+    },
+    {
+      "gloss": "OUVIR",
+      "file": "OUVIR.json"
+    },
+    {
+      "gloss": "GOSTAR",
+      "file": "GOSTAR.json"
+    },
+    {
+      "gloss": "AMAR",
+      "file": "AMAR.json"
+    },
+    {
+      "gloss": "AJUDAR",
+      "file": "AJUDAR.json"
+    },
+    {
+      "gloss": "NOME",
+      "file": "NOME.json"
+    },
+    {
+      "gloss": "ANOS",
+      "file": "ANOS.json"
+    },
+    {
+      "gloss": "BRASIL",
+      "file": "BRASIL.json"
+    },
+    {
+      "gloss": "SAO-PAULO",
+      "file": "SAO-PAULO.json"
+    },
+    {
+      "gloss": "RIO",
+      "file": "RIO.json"
+    },
+    {
+      "gloss": "BOM",
+      "file": "BOM.json"
+    },
+    {
+      "gloss": "RUIM",
+      "file": "RUIM.json"
+    },
+    {
+      "gloss": "GRANDE",
+      "file": "GRANDE.json"
+    },
+    {
+      "gloss": "PEQUENO",
+      "file": "PEQUENO.json"
+    },
+    {
+      "gloss": "BONITO",
+      "file": "BONITO.json"
+    },
+    {
+      "gloss": "SAUDADE",
+      "file": "SAUDADE.json"
+    },
+    {
+      "gloss": "FELIZ",
+      "file": "FELIZ.json"
+    },
+    {
+      "gloss": "TRISTE",
+      "file": "TRISTE.json"
+    },
+    {
+      "gloss": "COM-LICENCA",
+      "file": "COM-LICENCA.json"
+    },
+    {
+      "gloss": "DESCULPA",
+      "file": "DESCULPA.json"
+    }
+  ],
+  "total": 50
+}

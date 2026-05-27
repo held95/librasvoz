@@ -1,0 +1,69 @@
+{
+  "gloss": "L",
+  "display_name": "Letra L",
+  "duration_ms": 500,
+  "keyframes": [
+    {
+      "time_ms": 0,
+      "bones": {
+        "mixamorigRightShoulder": [
+          0,
+          0,
+          0.2
+        ],
+        "mixamorigRightArm": [
+          0,
+          0,
+          0.3
+        ],
+        "mixamorigRightForeArm": [
+          -0.5,
+          0,
+          0
+        ],
+        "mixamorigRightHand": [
+          0.10000000000000053,
+          0,
+          0
+        ],
+        "mixamorigRightHandThumb1": [
+          0.2,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "time_ms": 500,
+      "bones": {
+        "mixamorigRightShoulder": [
+          0,
+          0,
+          0.2
+        ],
+        "mixamorigRightArm": [
+          0,
+          0,
+          0.3
+        ],
+        "mixamorigRightForeArm": [
+          -0.5,
+          0,
+          0
+        ],
+        "mixamorigRightHand": [
+          0.10000000000000053,
+          0,
+          0
+        ],
+        "mixamorigRightHandThumb1": [
+          0.2,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "hand_shape": "letter_l",
+  "movement": "static"
+}

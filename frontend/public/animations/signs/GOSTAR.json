@@ -1,0 +1,159 @@
+{
+  "gloss": "GOSTAR",
+  "display_name": "Gostar",
+  "duration_ms": 1058,
+  "keyframes": [
+    {
+      "time_ms": 0,
+      "bones": {
+        "mixamorigRightShoulder": [
+          0.0,
+          0.0,
+          0.1
+        ],
+        "mixamorigRightArm": [
+          0.0,
+          0.0,
+          0.2397127693021015
+        ],
+        "mixamorigRightForeArm": [
+          0.11985638465105075,
+          0.0,
+          0.0
+        ],
+        "mixamorigRightHand": [
+          0.2,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "time_ms": 211,
+      "bones": {
+        "mixamorigRightShoulder": [
+          0.0,
+          0.0,
+          0.385316954888546
+        ],
+        "mixamorigRightArm": [
+          0.0,
+          0.0,
+          0.49139062651944754
+        ],
+        "mixamorigRightForeArm": [
+          0.24569531325972377,
+          0.0,
+          0.0
+        ],
+        "mixamorigRightHand": [
+          0.12748479794973797,
+          0.2714481157398059,
+          0.0
+        ]
+      }
+    },
+    {
+      "time_ms": 423,
+      "bones": {
+        "mixamorigRightShoulder": [
+          0.0,
+          0.0,
+          0.276335575687742
+        ],
+        "mixamorigRightArm": [
+          0.0,
+          0.0,
+          0.06398333964002255
+        ],
+        "mixamorigRightForeArm": [
+          0.031991669820011275,
+          0.0,
+          0.0
+        ],
+        "mixamorigRightHand": [
+          -0.03747626291714488,
+          0.23115397283273675,
+          0.0
+        ]
+      }
+    },
+    {
+      "time_ms": 634,
+      "bones": {
+        "mixamorigRightShoulder": [
+          0.0,
+          0.0,
+          -0.07633557568774191
+        ],
+        "mixamorigRightArm": [
+          0.0,
+          0.0,
+          -0.45184674790818513
+        ],
+        "mixamorigRightForeArm": [
+          -0.22592337395409257,
+          0.0,
+          0.0
+        ],
+        "mixamorigRightHand": [
+          -0.1752613360087727,
+          -0.07460696614945637,
+          0.0
+        ]
+      }
+    },
+    {
+      "time_ms": 846,
+      "bones": {
+        "mixamorigRightShoulder": [
+          0.0,
+          0.0,
+          -0.18531695488854608
+        ],
+        "mixamorigRightArm": [
+          0.0,
+          0.0,
+          -0.3432399875533864
+        ],
+        "mixamorigRightForeArm": [
+          -0.1716199937766932,
+          0.0,
+          0.0
+        ],
+        "mixamorigRightHand": [
+          -0.18595529717765033,
+          -0.2946861752186066,
+          0.0
+        ]
+      }
+    },
+    {
+      "time_ms": 1058,
+      "bones": {
+        "mixamorigRightShoulder": [
+          0.0,
+          0.0,
+          0.09999999999999994
+        ],
+        "mixamorigRightArm": [
+          0.0,
+          0.0,
+          0.2397127693021014
+        ],
+        "mixamorigRightForeArm": [
+          0.1198563846510507,
+          0.0,
+          0.0
+        ],
+        "mixamorigRightHand": [
+          -0.061803398874989514,
+          -0.176335575687742,
+          0.0
+        ]
+      }
+    }
+  ],
+  "hand_shape": "peace",
+  "movement": "tap"
+}

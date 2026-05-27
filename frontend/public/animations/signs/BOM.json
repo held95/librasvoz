@@ -1,0 +1,209 @@
+{
+  "gloss": "BOM",
+  "display_name": "Bom",
+  "duration_ms": 1076,
+  "keyframes": [
+    {
+      "time_ms": 0,
+      "bones": {
+        "mixamorigRightShoulder": [
+          0.0,
+          0.0,
+          0.1
+        ],
+        "mixamorigRightArm": [
+          0.0,
+          0.0,
+          0.2397127693021015
+        ],
+        "mixamorigRightForeArm": [
+          0.11985638465105075,
+          0.0,
+          0.0
+        ],
+        "mixamorigRightHand": [
+          0.2,
+          0.0,
+          0.0
+        ],
+        "mixamorigLeftShoulder": [
+          0.0,
+          0.0,
+          -0.06999999999999999
+        ],
+        "mixamorigLeftArm": [
+          0.0,
+          0.0,
+          -0.16779893851147104
+        ],
+        "mixamorigLeftHand": [
+          -0.2,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "time_ms": 269,
+      "bones": {
+        "mixamorigRightShoulder": [
+          0.0,
+          0.0,
+          0.4
+        ],
+        "mixamorigRightArm": [
+          0.0,
+          0.0,
+          0.4387912809451864
+        ],
+        "mixamorigRightForeArm": [
+          0.2193956404725932,
+          0.0,
+          0.0
+        ],
+        "mixamorigRightHand": [
+          0.09079809994790937,
+          0.2963065021785413,
+          0.0
+        ],
+        "mixamorigLeftShoulder": [
+          0.0,
+          0.0,
+          -0.27999999999999997
+        ],
+        "mixamorigLeftArm": [
+          0.0,
+          0.0,
+          -0.30715389666163045
+        ],
+        "mixamorigLeftHand": [
+          -0.09079809994790937,
+          0.23704520174283306,
+          0.0
+        ]
+      }
+    },
+    {
+      "time_ms": 538,
+      "bones": {
+        "mixamorigRightShoulder": [
+          0.0,
+          0.0,
+          0.10000000000000005
+        ],
+        "mixamorigRightArm": [
+          0.0,
+          0.0,
+          -0.23971276930210145
+        ],
+        "mixamorigRightForeArm": [
+          -0.11985638465105072,
+          0.0,
+          0.0
+        ],
+        "mixamorigRightHand": [
+          -0.11755705045849461,
+          0.09270509831248425,
+          0.0
+        ],
+        "mixamorigLeftShoulder": [
+          0.0,
+          0.0,
+          -0.07000000000000003
+        ],
+        "mixamorigLeftArm": [
+          0.0,
+          0.0,
+          0.167798938511471
+        ],
+        "mixamorigLeftHand": [
+          0.11755705045849461,
+          0.0741640786499874,
+          0.0
+        ]
+      }
+    },
+    {
+      "time_ms": 807,
+      "bones": {
+        "mixamorigRightShoulder": [
+          0.0,
+          0.0,
+          -0.19999999999999998
+        ],
+        "mixamorigRightArm": [
+          0.0,
+          0.0,
+          -0.4387912809451864
+        ],
+        "mixamorigRightForeArm": [
+          -0.2193956404725932,
+          0.0,
+          0.0
+        ],
+        "mixamorigRightHand": [
+          -0.19753766811902757,
+          -0.26730195725651035,
+          0.0
+        ],
+        "mixamorigLeftShoulder": [
+          0.0,
+          0.0,
+          0.13999999999999999
+        ],
+        "mixamorigLeftArm": [
+          0.0,
+          0.0,
+          0.30715389666163045
+        ],
+        "mixamorigLeftHand": [
+          0.19753766811902757,
+          -0.2138415658052083,
+          0.0
+        ]
+      }
+    },
+    {
+      "time_ms": 1076,
+      "bones": {
+        "mixamorigRightShoulder": [
+          0.0,
+          0.0,
+          0.09999999999999994
+        ],
+        "mixamorigRightArm": [
+          0.0,
+          0.0,
+          0.2397127693021014
+        ],
+        "mixamorigRightForeArm": [
+          0.1198563846510507,
+          0.0,
+          0.0
+        ],
+        "mixamorigRightHand": [
+          -0.061803398874989514,
+          -0.176335575687742,
+          0.0
+        ],
+        "mixamorigLeftShoulder": [
+          0.0,
+          0.0,
+          -0.06999999999999995
+        ],
+        "mixamorigLeftArm": [
+          0.0,
+          0.0,
+          -0.16779893851147096
+        ],
+        "mixamorigLeftHand": [
+          0.061803398874989514,
+          -0.1410684605501936,
+          0.0
+        ]
+      }
+    }
+  ],
+  "hand_shape": "index",
+  "movement": "circular"
+}

@@ -1,0 +1,69 @@
+{
+  "gloss": "R",
+  "display_name": "Letra R",
+  "duration_ms": 500,
+  "keyframes": [
+    {
+      "time_ms": 0,
+      "bones": {
+        "mixamorigRightShoulder": [
+          0,
+          0,
+          0.2
+        ],
+        "mixamorigRightArm": [
+          0,
+          0,
+          0.3
+        ],
+        "mixamorigRightForeArm": [
+          -0.5,
+          0,
+          0
+        ],
+        "mixamorigRightHand": [
+          0.20000000000000107,
+          0,
+          0
+        ],
+        "mixamorigRightHandThumb1": [
+          0.2,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "time_ms": 500,
+      "bones": {
+        "mixamorigRightShoulder": [
+          0,
+          0,
+          0.2
+        ],
+        "mixamorigRightArm": [
+          0,
+          0,
+          0.3
+        ],
+        "mixamorigRightForeArm": [
+          -0.5,
+          0,
+          0
+        ],
+        "mixamorigRightHand": [
+          0.20000000000000107,
+          0,
+          0
+        ],
+        "mixamorigRightHandThumb1": [
+          0.2,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "hand_shape": "letter_r",
+  "movement": "static"
+}

@@ -1,0 +1,69 @@
+{
+  "gloss": "E",
+  "display_name": "Letra E",
+  "duration_ms": 500,
+  "keyframes": [
+    {
+      "time_ms": 0,
+      "bones": {
+        "mixamorigRightShoulder": [
+          0,
+          0,
+          0.2
+        ],
+        "mixamorigRightArm": [
+          0,
+          0,
+          0.3
+        ],
+        "mixamorigRightForeArm": [
+          -0.5,
+          0,
+          0
+        ],
+        "mixamorigRightHand": [
+          0.5,
+          0,
+          0
+        ],
+        "mixamorigRightHandThumb1": [
+          0.3,
+          0,
+          0.3
+        ]
+      }
+    },
+    {
+      "time_ms": 500,
+      "bones": {
+        "mixamorigRightShoulder": [
+          0,
+          0,
+          0.2
+        ],
+        "mixamorigRightArm": [
+          0,
+          0,
+          0.3
+        ],
+        "mixamorigRightForeArm": [
+          -0.5,
+          0,
+          0
+        ],
+        "mixamorigRightHand": [
+          0.5,
+          0,
+          0
+        ],
+        "mixamorigRightHandThumb1": [
+          0.3,
+          0,
+          0.3
+        ]
+      }
+    }
+  ],
+  "hand_shape": "letter_e",
+  "movement": "static"
+}

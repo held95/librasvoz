@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: librasvoz-api
+    runtime: docker
+    dockerfilePath: backend/Dockerfile
+    dockerContext: backend
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: APP_ENV
+        value: production
+      - key: CORS_ORIGINS
+        value: https://librasvoz.vercel.app
+      - key: WHISPER_MODEL_SIZE
+        value: base
